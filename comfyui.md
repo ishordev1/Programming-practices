@@ -75,7 +75,7 @@
  - !wget                  <-----------------------  use to download 
 - -p  <- this is use to give folder path which folder you want to download
 ```
-!wget modal link -p folder path
+!wget modal link -P folder path
 ```
 <img width="806" height="58" alt="image" src="https://github.com/user-attachments/assets/35c97f60-a400-441f-9fb9-70ce199262cf" />
 
