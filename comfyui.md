@@ -1,4 +1,7 @@
 # Comfy UI Basic to advance notes
+### technical term
+- Node
+- collection of node -> SubGraph
 
 - ctrl+B -----------------> bypass node
 ## Node Details:
