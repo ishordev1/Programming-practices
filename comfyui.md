@@ -2,7 +2,12 @@
 ### technical term
 - Node
 - collection of node -> SubGraph
+-------
+### Google Colab
+  - ! <---------- this use to tell colab this is not python code, because it treate every code like python code.
+  - ex: !git clone or !ls !cd etc
 
+  - 
 - ctrl+B -----------------> bypass node
 ## Node Details:
 - Load Image in node  -----> Load Image
@@ -40,6 +45,9 @@
 
 # run in colab
 - !git clone repo  link
+```
+!git clone https://github.com/Comfy-Org/ComfyUI.git
+```
 - ls   or !pwd   or %cd /content/ComfyUI
 - %cd ComfyUI
 - !pip install -r requirements.txt
