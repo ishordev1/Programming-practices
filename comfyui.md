@@ -57,7 +57,8 @@
  - when comfy ui install in colab, it can only run in colab means colab is local virtual mechine, so we expose it ip in internet and direct access that ip with other browser or anyother device.
 
 
-
+# WorkFlow Copy
+1. copy json and direct past in canvas, it will open workflow
 
 
 
