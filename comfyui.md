@@ -41,7 +41,7 @@
 - %cd ComfyUI
 - !pip install -r requirements.txt
 - !python main.py --listen --enable-cors-header                         <------here also enable cross origin
-- --lowvram         <--------- this means when if modal is large and gpu is not engough it will use some cpu
+- --lowvram         <--------- this means when if modal is large and gpu is not engough it will use some cpu, so it not crash program
 ```
 !python main.py --listen --enable-cors-header --lowvram
 ```
