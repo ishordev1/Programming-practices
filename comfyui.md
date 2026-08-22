@@ -38,9 +38,13 @@
 # run in colab
 - !git clone repo  link
 - ls   or !pwd   or %cd /content/ComfyUI
-- %cd ComfyUi
+- %cd ComfyUI
 - !pip install -r requirements.txt
 - !python main.py --listen --enable-cors-header                         <------here also enable cross origin
+- --lowvram         <--------- this means when if modal is large and gpu is not engough it will use some cpu
+```
+!python main.py --listen --enable-cors-header --lowvram
+```
 - copy url and open pinggy past url and from pinggy copy and in colab  past in terminal, hit enter type yes
 -  
 
@@ -48,3 +52,31 @@
  # Pinggy
  - it is a bridge tunnel where expose local ip in internet, so after expose any user can access that application in the internet.
  - when comfy ui install in colab, it can only run in colab means colab is local virtual mechine, so we expose it ip in internet and direct access that ip with other browser or anyother device.
+
+
+
+
+
+
+ # When model downnload also see it folder structure, and  place in that folder
+ - first stop that running cell
+ - !wget                  <-----------------------  use to download 
+- -p  <- this is use to give folder path which folder you want to download
+```
+!wget modal link -p folder path
+```
+<img width="806" height="58" alt="image" src="https://github.com/user-attachments/assets/35c97f60-a400-441f-9fb9-70ce199262cf" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
