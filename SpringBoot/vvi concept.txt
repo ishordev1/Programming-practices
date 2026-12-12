@@ -1,3 +1,7 @@
+# Always remember this point before building project,
+i. alway make package for MapToDto. -----> in this package put all model to dto function, to  avoid n+1 query.
+
+
 1. json manage
 parents-> @JsonManageReference
 child-> @JsonbackReference
