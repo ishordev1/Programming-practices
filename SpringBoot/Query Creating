@@ -1,0 +1,4 @@
+# Create Query using jpa
+## JPQL Query
+i. findByrelationshipColumn_relationshipTableColumn -----------> underScore is use to search direct in that table without _ also work but first search in  first table and then goes in relationship table
+ex: findByVariant_id()
