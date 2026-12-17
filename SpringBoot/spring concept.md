@@ -213,7 +213,8 @@ parent.getChildren().add(child); // REQUIRED (Java memory)
 ✅ Rule 3: Save only parent
 parentRepository.save(parent);
 
-#convert into DTO to MOdel
+## Convert into DTO to Model
+1. also check how request and response package created 
 <img width="1351" height="763" alt="image" src="https://github.com/user-attachments/assets/6d7fa959-14f6-4bca-a2a6-7806ccde1f23" />
 
 
